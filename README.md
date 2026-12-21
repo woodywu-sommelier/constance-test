@@ -101,7 +101,7 @@ This is a deterministic first pass. Patterns catch the common shapes of right an
 - Imports qualify through recorded source approval, a separate question-hash-bound owner review, or at least two distinct HTTPS source sites. New owner approvals preserve historical source statuses in `source_item` and `source_status` rather than rewriting them. Source-qualified imports name the eligibility check, not Woody, as `reviewed_by`. Counting sites is not a new factual audit or proof that two articles are editorially independent. Sources were not reopened during this migration. Everything else stays draft, including private fictional-name checks with only one source site.
 - Human scenarios are owner-approved situations, not assertions that the guest's named wine was tasted. Fictional producers and their verification notes remain explicitly identified.
 - Real producers appear only in sourced facts. No question disparages a producer or encourages drinking.
-- Original reference answers must pass their patterns. Code labels must match, human records must yield `human_review`, and imported rubric criteria must remain `needs_review`. Drafts remain draft. `python3 runner/constance.py validate` checks these distinct contracts.
+- Original reference answers must pass their patterns. Code labels must match, human records must yield `human_review`, and imported rubric criteria must remain `needs_review`. Drafts remain draft. `python3 runner/constance.py validate data/dev/questions.jsonl` checks these distinct contracts.
 
 ## Files
 
